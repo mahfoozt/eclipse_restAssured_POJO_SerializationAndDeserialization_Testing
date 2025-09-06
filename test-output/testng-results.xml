@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-05T18:08:53 MST" name="Default suite" finished-at="2025-09-05T18:08:54 MST" duration-ms="1728">
+    <groups>
+    </groups>
+    <test started-at="2025-09-05T18:08:53 MST" name="Default test" finished-at="2025-09-05T18:08:54 MST" duration-ms="1728">
+      <class name="employeeSerializationAndDeserialization.Employee_SerializationAndDeserialization">
+        <test-method signature="employee_serializationAndDeserialization()[pri:0, instance:employeeSerializationAndDeserialization.Employee_SerializationAndDeserialization@67d48005]" started-at="2025-09-05T18:08:53 MST" name="employee_serializationAndDeserialization" finished-at="2025-09-05T18:08:54 MST" duration-ms="1690" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- employee_serializationAndDeserialization -->
+      </class> <!-- employeeSerializationAndDeserialization.Employee_SerializationAndDeserialization -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
